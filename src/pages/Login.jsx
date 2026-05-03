@@ -79,7 +79,7 @@ export default function Login() {
                 <Mail size={14} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-surface-500 pointer-events-none" />
                 <input
                   type="email" value={email} onChange={e => setEmail(e.target.value)}
-                  placeholder="alimurtaza@9468369.com"
+                  placeholder="alimurtaza9468369.com"
                   className="w-full bg-surface-800 border border-surface-700 rounded-xl pl-10 pr-4 py-3 text-sm text-surface-200 placeholder-surface-600 focus:outline-none focus:border-brand-500/60 transition-colors"
                 />
               </div>

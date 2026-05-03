@@ -95,7 +95,7 @@ export default function SettingsPage() {
       {/* Profile */}
       <Section icon={User} title="Profile" sub="Your account information">
         <Field label="Display Name" value={displayName} onChange={setDisplayName} placeholder="Your name" />
-        <Field label="Email Address" value={email} onChange={setEmail} type="email" placeholder="you@example.com" />
+        <Field label="Email Address" value={email} onChange={setEmail} type="email" placeholder="ali@gmail.com" />
         <div className="py-3">
           <label className="block text-xs text-surface-400 mb-1.5">Plan</label>
           <div className="flex items-center gap-2">

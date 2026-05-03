@@ -4,7 +4,7 @@ import { mockProjects, mockClonePairs } from '../data/mockData';
 const AppContext = createContext(null);
 
 export function AppProvider({ children }) {
-  const [user] = useState({ name: 'Alex Chen', email: 'alex@codelab.io', plan: 'Pro' });
+  const [user] = useState({ name: 'Ali Murtaza', email: 'alimurtaza9468369@gmail.com', plan: 'Pro' });
   const [projects, setProjects] = useState(mockProjects);
   const [clonePairs] = useState(mockClonePairs);
   const [activeProject, setActiveProject] = useState(null);
